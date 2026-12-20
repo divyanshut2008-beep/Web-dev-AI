@@ -1,0 +1,11 @@
+{
+  "name": "college-fest-budget-allocator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive college fest budget planning dashboard",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node preview.js"
+  },
+  "engines": { "node": ">=18" }
+}
